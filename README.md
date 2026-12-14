@@ -1,2 +1,1 @@
-# ICEBEAR
-Web
+# ICE BEAR básico para GitHub
